@@ -1,0 +1,7 @@
+
+name: NixSMP
+version: 1.0
+main: me.sebby.powersmp.PowerSMP
+api-version: '1.21.11'
+author: Sebby
+description: NixSMP Random Power System
