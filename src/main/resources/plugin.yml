@@ -1,7 +1,19 @@
 
 name: NixSMP
-version: 1.0
+version: 2.0
 main: me.sebby.powersmp.PowerSMP
 api-version: '1.21.11'
 author: Sebby
-description: NixSMP Random Power System
+description: NixSMP Power System V2
+
+commands:
+  power:
+    description: View your NixSMP profile
+    usage: /power
+    aliases:
+      - powers
+
+permissions:
+  nixsmp.admin:
+    description: Access NixSMP admin commands
+    default: op
